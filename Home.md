@@ -407,3 +407,27 @@ méthode charAt() = Le résultat de la méthode charAt() sera un caractère : il
 
 méthode indexOf() = La méthode indexOf() explore une chaîne de caractères à la recherche d'une suite donnée de caractères, et renvoie la position (ou l'index) de la sous-chaîne passée en argument. la méthode indexOf() explore à partir du début de la chaîne, lastIndexOf() explore en partant de la fin, mais renvoie l'index à partir du début de la chaîne. Ces deux méthodes prennent un caractère ou une chaîne de caractères comme argument, et renvoient un int. Tout comme charAt() et substring(), le premier caractère porte le numéro 0
 
+Ca sert plus a rien de faire de jeux pc . Trop peu d’utilisateur.
+Kojima 
+jeu pc 20 à 30 % moins cher 
+
+extensions / dlc 
+
+vmc : virtual machine
+
+
+JAVA 
+
+
+(int = type de variable) , (num = nom de la variable) (« = » = affection) (0 = déclaration)
+int num = 0 ; 
+
+variable 
+type de variable 
+déclaration/affection 
+instanciation
+incrémentation/désincrémentation i++ 
+return : retourner une valeur 
+a la fin d’une méthode il y a toujours un return, il retourne une valeur qui est stocké dans le nom de la méthode 
+
+FIN JAVA 
