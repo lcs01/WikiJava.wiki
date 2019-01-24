@@ -1,5 +1,28 @@
 Welcome to the WikiJava wiki!
 
+Itération :un itérateur permet de parcourir des collections : arraylist est une correction. 
+variables :
+
+methode / fonction : une fonction est une action 
+une methode est une fonction associé a un objet
+Hors en JS une fonction est un objet
+
+Objet Java : C'est quoi un objet en Java ? Un objet est une instance d'une classe, qui est l'outil fondamental de programmation en Java. Une classe peut aussi être considérée comme une description de ce qu'il faut faire pour créer un objet. Les classes sont composées de méthodes et d'attributs qui peuvent être public, private ou protected.
+
+Collections : différents types de collections
+Interface qui encapsule. 
+Interface collection 
+Interface list 
+Objet list 
+typeset , map : clé valeur (systeme de tableau)
+macro  
+comment utilise 
+
+boucles fonctions :
+tableaux : arraylist , itération
+tableaux a 2 dimensions : 
+concatenation ?? 
+Informatique Generale : 
 
 
 
