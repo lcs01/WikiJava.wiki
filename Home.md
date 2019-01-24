@@ -406,3 +406,4 @@ méthode substring() = La méthode substring() extrait une partie d'une chaîne
 méthode charAt() = Le résultat de la méthode charAt() sera un caractère : il s'agit d'une méthode d'extraction de caractère. 
 
 méthode indexOf() = La méthode indexOf() explore une chaîne de caractères à la recherche d'une suite donnée de caractères, et renvoie la position (ou l'index) de la sous-chaîne passée en argument. la méthode indexOf() explore à partir du début de la chaîne, lastIndexOf() explore en partant de la fin, mais renvoie l'index à partir du début de la chaîne. Ces deux méthodes prennent un caractère ou une chaîne de caractères comme argument, et renvoient un int. Tout comme charAt() et substring(), le premier caractère porte le numéro 0
+
