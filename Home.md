@@ -148,3 +148,39 @@ Un applet est écrit dans un langage différent du langage de script utilisé da
 Le logiciel placé dans l'applet peut être de tout type, il peut donc s'agir d'une interface de messagerie instantanée, d'un jeu ou encore d'une animation. Il nécessite toujours l'installation d'une machine virtuelle sur le système d'exploitation. 
 Bon nombre d'applets sont, en 2005, programmées en langage Java. Par extension, on peut actuellement rencontrer des applets s'appuyant sur la technologie Adobe Flash ou Silverlight (Rich Internet Application). 
 
+Java
+
+les opérations : 
+
+pour savoir si un nombre est pair ou impair il faut utilisé modulo %
+	int nb1 = (int) Math.floor(Math.random()* 1001);
+    	int nb2 = (int) Math.floor(Math.random()* 1001);
+    	int nb3 = (int) Math.floor(Math.random()* 1001);
+    	
+    	int i ; 
+    	int [] nbAleatoire= {nb1,nb2, nb3 };  // je génere un tableau contenant ces nombres 
+                 boolean pair= true ; 
+                 boolean impair = false;
+                 
+    			for ( i= 0 ; i <nbAleatoire.length;i++) {
+    			int []test= {2,4,6,8};
+    			if(nbAleatoire[i]% test[0]== 0) {
+    				System.out.println("nombre pair " + nbAleatoire[i]);
+    			}
+    			else {
+    				
+    				System.out.println("nombre impair " + nbAleatoire[i]);
+    			}
+
+
+Objet : 
+
+quand ca varie c’est parametrable 
+
+différence fonction / methode java : 
+méthode : 
+une méthode est toujours parametrable 
+
+static : 
+
+void : vide (si la methode ne retourne pas d’attribut ) 
