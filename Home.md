@@ -184,3 +184,9 @@ une méthode est toujours parametrable
 static : 
 
 void : vide (si la methode ne retourne pas d’attribut ) 
+
+
+
+
+
+
