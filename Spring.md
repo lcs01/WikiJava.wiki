@@ -1,0 +1,1 @@
+En informatique, Spring est un framework libre pour construire et définir l'infrastructure d'une application java, dont il facilite le développement et les tests. En 2004, Rod Johnson a écrit le livre Expert One-on-One J2EE Design and Development qui explique les raisons de la création de Spring. Wikipédia
