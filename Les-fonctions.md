@@ -3,5 +3,7 @@ la signature : premiere ligne de la fonction. , les informations du nom, du para
 public static boolean isPair (String) {  // la signature 
 
 
+return false;  // la signature ? 
+
 
  }
