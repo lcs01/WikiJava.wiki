@@ -2,15 +2,23 @@
 
 
 
-Math.random 
+ - Math.random 
+
 	int nb1 = (int) Math.floor(Math.random()* 1001)
 
 
-length()
+ - length() : trouver la longueur 
 
-substring()
+ - substring()  : enlever un element 
 
-Scanner() 
+ - Scanner()   : scanner 
+
+ - indexOf()  : aller à l'index 
+
+ - toUpperCase() / toLowerCase : Mettre un majuscule / en minuscule 
+
+
+
 
 
 
