@@ -2,7 +2,7 @@
 
 
 
- - Math.random 
+ - Math.random   : génerer un nombre aléatoire
 
 	int nb1 = (int) Math.floor(Math.random()* 1001)
 
@@ -15,7 +15,9 @@
 
  - indexOf()  : aller à l'index 
 
- - toUpperCase() / toLowerCase : Mettre un majuscule / en 
+ - toUpperCase() / toLowerCase : Mettre un majuscule / en minuscule
+ 
+ - 
 
  - 
 
