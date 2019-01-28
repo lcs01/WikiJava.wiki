@@ -1,6 +1,0 @@
-. 
-
-Concaténation
-
-Les membres : attribuer méthode
-Les membres d’instance : instance : objet instancier : = new créer un objet de la classe Le Scanner import de l’objet
