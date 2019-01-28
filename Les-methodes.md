@@ -15,7 +15,9 @@
 
  - indexOf()  : aller à l'index 
 
- - toUpperCase() / toLowerCase : Mettre un majuscule / en minuscule 
+ - toUpperCase() / toLowerCase : Mettre un majuscule / en 
+
+ - 
 
 
 
