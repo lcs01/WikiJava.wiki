@@ -1,26 +1,47 @@
 Les constantes
+
 Dans une application il arrive fréquemment que l’on utilise des valeurs numériques ou
+
 chaînes de caractères qui ne seront pas modifiées pendant le fonctionnement de
-l’application. Il est conseillé, pour faciliter la lecture du code, de définir ces valeurs sous
+
+l’application.
+
+ Il est conseillé, pour faciliter la lecture du code, de définir ces valeurs sous
 forme de constantes.
+
 La définition d’une constante se fait en ajoutant le mot clé final devant la déclaration d’une
-variable. Il est obligatoire d’initialiser la constante au moment de sa déclaration (c’est le
+variable.
+
+ Il est obligatoire d’initialiser la constante au moment de sa déclaration (c’est le
 seul endroit où il est possible de faire une affectation à la constante).
+
 final double TAUXTVA=1.196;
+
 La constante peut être alors utilisée dans le code à la place de la valeur littérale qu’elle
 représente.
+
 prixTtc=prixHt*TAUXTVA;
+
 Les règles concernant la durée de vie et la portée des constantes sont identiques à celles
 concernant les variables.
+
 La valeur d’une constante peut également être calculée à partir d’une autre constante.
 final double TOTAL=100;
+
 final double DEMI=TOTAL/2;
-De nombreuses constantes sont déjà définies au niveau du langage Java. Elles sont
-définies comme membres static des nombreuses classes du langage. Par convention les
-noms des constantes sont orthographiés entièrement en majuscules.
+
+De nombreuses constantes sont déjà définies au niveau du langage Java. 
+
+Elles sont définies comme membres static des nombreuses classes du langage. 
+
+Par convention les noms des constantes sont orthographiés entièrement en majuscules.
+
 Les énumérations
+
 Une énumération va nous permettre de définir un ensemble de constantes qui sont liées
+
 entre elles. La déclaration se fait de la manière suivante :
+
 public enum Jours
 {
 DIMANCHE,
@@ -32,7 +53,9 @@ VENDREDI,
 SAMEDI
 }
 La première valeur de l’énumération est initialisée à zéro. Les constantes suivantes sont
+
 ensuite initialisées avec un incrément de un. La déclaration précédente aurait donc pu
+
 s’écrire :
 public class Jours
 {
@@ -93,10 +116,14 @@ for(Daltons d: Daltons.values())
 System.out.println(d.toString());
 }
 Une fois définie, une énumération peut être utilisée comme un nouveau type de données.
+
 Vous pouvez donc déclarer une variable avec pour type votre énumération.
+
 Jours repere;
+
 Il est alors possible d’utiliser la variable en lui affectant une des valeurs définies dans
 l’énumération.
+
 repère=Jours.LUNDI;
 Lorsque vous faites référence à un élément de votre énumération, vous devez le faire
 précéder du nom de l’énumération comme dans l’exemple précédent. L’affectation à la
