@@ -1,4 +1,4 @@
-              Méthodes 
+              Les méthodes 
 
 
 
