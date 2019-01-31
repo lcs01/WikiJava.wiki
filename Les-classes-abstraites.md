@@ -1,0 +1,1 @@
+En programmation orientée objet, une classe abstraite est une classe dont l'implémentation n'est pas complète et qui n'est pas instanciable. Elle sert de base à d'autres classes dérivées. Wikipédia
