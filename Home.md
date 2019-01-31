@@ -7,3 +7,7 @@ Java est une technique informatique développée initialement par Sun Microsyste
  - Sensible à la casse 
 
  - Paradygme de programmation :  Programmation orientée objet. 
+
+
+
+ - Le main est un objet
